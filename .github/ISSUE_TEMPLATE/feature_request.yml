@@ -1,0 +1,41 @@
+name: "💡 改善要望・機能リクエスト"
+description: "「こんな練習モードが欲しい！」「このコード進行を追加してほしい！」「ここをもっと使いやすくしてほしい」などのアイデアをお寄せください"
+title: "[要望] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Basslingo を遊んでいただきありがとうございます！ベーシストの皆さんの声をもとにアプリをどんどん進化させていきます🎸
+
+  - type: dropdown
+    id: target_area
+    attributes:
+      label: "どの機能・画面に関する要望ですか？"
+      options:
+        - "🎸 セッションモード（コード譜・アドリブ採点）"
+        - "🚃 電車モード（4種のミニゲーム）"
+        - "🎵 課題曲・コード進行・ジャンルの追加リクエスト"
+        - "🎙️ 実機ベース入力・オーディオIF・チューナー"
+        - "🔥 指板ヒートマップ・バッジ・成長要素"
+        - "📱 スマホ横持ち・PC画面の操作性 / UI"
+        - "その他"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "欲しい機能・改善してほしい内容"
+      description: "できるだけ具体的に書いていただけると実装しやすくなります！"
+      placeholder: "例：5弦ベース（Low-B）の表示切替モードが欲しい／ファンク定番の〇〇進行を課題曲に追加してほしい／リザルト画面で小節ごとのミス位置を見たい など"
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: "どんな場面で使いたいですか？（任意）"
+      placeholder: "例：セッション定番曲を練習するときにキーEbで回したい、通勤電車で片手でも押しやすくしたい など"
+    validations:
+      required: false

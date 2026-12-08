@@ -1,0 +1,51 @@
+name: "🐛 バグ・不具合報告"
+description: "音が鳴らない、判定がおかしい、画面が崩れるなどの不具合を見つけた場合はこちらから教えてください"
+title: "[不具合] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        不具合のご報告ありがとうございます！
+        ※ iPhone / iPad で音が鳴らない場合は、本体側面の**消音スイッチ（マナーモード）が解除されているか**（またはイヤホン接続中か）もあわせてご確認ください。
+
+  - type: dropdown
+    id: device_env
+    attributes:
+      label: "お使いの端末・ブラウザ"
+      options:
+        - "iPhone / iPad（Safari / ホーム画面PWA）"
+        - "Android スマホ・タブレット（Chrome / ホーム画面PWA）"
+        - "Windows PC（Chrome / Edge 等）"
+        - "Mac（Chrome / Safari 等）"
+        - "Linux PC"
+        - "その他"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: input_method
+    attributes:
+      label: "演奏の入力方法"
+      options:
+        - "画面タップ / キーボード操作のみ（楽器接続なし）"
+        - "オーディオインターフェース接続（USBライン入力）"
+        - "ベースアンプ ＋ 端末の内蔵マイク"
+    validations:
+      required: true
+
+  - type: textarea
+    id: symptoms
+    attributes:
+      label: "起きた現象"
+      placeholder: "例：Ch.5の丸サ進行でKeyをBbに変えてセッション開始を押すと〇〇になる／Input 2を選んでもレベルメーターが動かない など"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "再現手順やオーディオIFの機種名（わかれば・任意）"
+      placeholder: "例：Focusrite Scarlett Solo (3rd Gen) を接続 → 調整モーダルで入力テストを押す"
+    validations:
+      required: false
