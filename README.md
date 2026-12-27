@@ -33,3 +33,11 @@
 * 📋 **[現在寄せられている要望一覧（Issues）を見る](https://github.com/Yu-lign/basslingo-feedback/issues)**
 
 お寄せいただいたアイデアやご報告をもとに、順次アップデートを行っています！
+
+---
+
+## Basslingo を使う / Try Basslingo
+
+**[Basslingo](https://basslingo.pages.dev/)** は、コード譜からベースのアドリブを練習できる無料Webアプリです。登録不要で、ブラウザですぐ使えます。
+
+**[Basslingo](https://basslingo.pages.dev/)** is a free web app for practicing bass improvisation from chord charts. No sign-up required — just open it in your browser and start playing.
